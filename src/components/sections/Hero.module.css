@@ -1,0 +1,89 @@
+.hero {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: 3rem;
+  min-height: min(calc(100svh - var(--header-height)), 760px);
+  padding-block: 2rem;
+}
+
+.summary h1 {
+  font-size: clamp(1.75rem, 3.4vw, 2.6rem);
+  font-weight: 600;
+  line-height: 1.3;
+  text-wrap: balance;
+}
+
+/* Linha própria e altura fixa: o texto que muda não empurra o resto da página */
+.typed {
+  display: block;
+  min-height: 1.3em;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.caret {
+  display: inline-block;
+  width: 0.12em;
+  height: 1em;
+  margin-left: 0.1em;
+  background-color: var(--text);
+  vertical-align: -0.12em;
+  animation: blink 0.9s steps(1) infinite;
+}
+
+.motto {
+  margin-block: 1.25rem 2rem;
+  color: var(--muted);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.primary,
+.secondary {
+  padding: 0.6rem 1.25rem;
+  border: 1px solid var(--accent);
+  text-decoration: none;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+.primary {
+  background-color: var(--accent);
+  color: var(--bg);
+  font-weight: 500;
+}
+
+.primary:hover {
+  background-color: transparent;
+  color: var(--text);
+}
+
+.secondary:hover {
+  background-color: var(--accent);
+  color: var(--bg);
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@media (max-width: 800px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    min-height: 0;
+  }
+
+  /* A frase mais longa precisa caber em uma linha a partir de 320px */
+  .summary h1 {
+    font-size: clamp(1.25rem, 7vw, 2.5rem);
+  }
+}

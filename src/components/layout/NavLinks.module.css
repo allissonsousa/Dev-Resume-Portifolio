@@ -1,0 +1,42 @@
+.list {
+  display: flex;
+  gap: clamp(1rem, 2.5vw, 2.25rem);
+}
+
+.link,
+.active {
+  position: relative;
+  display: inline-block;
+  padding-block: 0.6rem;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.link:hover,
+.active {
+  color: var(--text);
+}
+
+.active {
+  font-weight: 500;
+}
+
+.indicator {
+  position: absolute;
+  inset: auto 0 0.35rem;
+  height: 2px;
+  background-color: var(--accent);
+}
+
+@media (max-width: 800px) {
+  .list {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .link,
+  .active {
+    font-size: 1.25rem;
+  }
+}

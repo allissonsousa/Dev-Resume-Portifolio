@@ -1,0 +1,29 @@
+.columns {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  align-items: center;
+  gap: 4rem;
+}
+
+.text {
+  display: grid;
+  gap: 1.25rem;
+  max-width: 65ch;
+}
+
+.portrait img {
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 800px) {
+  .columns {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .portrait {
+    width: min(300px, 100%);
+    margin-inline: auto;
+  }
+}

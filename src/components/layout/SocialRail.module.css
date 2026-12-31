@@ -1,0 +1,24 @@
+.rail {
+  position: fixed;
+  top: 0;
+  left: 1.5rem;
+  z-index: 11;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.line {
+  width: 2px;
+  height: 130px;
+  background-color: var(--muted);
+  transform-origin: top;
+}
+
+/* Só aparece quando há margem livre ao lado do conteúdo */
+@media (max-width: 1360px) {
+  .rail {
+    display: none;
+  }
+}

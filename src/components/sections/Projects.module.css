@@ -1,0 +1,17 @@
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.list > li {
+  flex: 0 1 calc((100% - 3rem) / 3);
+  min-width: min(300px, 100%);
+}
+
+@media (max-width: 680px) {
+  .list > li {
+    flex-basis: 100%;
+  }
+}

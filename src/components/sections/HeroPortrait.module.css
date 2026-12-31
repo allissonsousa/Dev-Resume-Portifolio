@@ -1,0 +1,66 @@
+.portrait {
+  width: 100%;
+  max-width: 440px;
+  margin-inline: auto;
+}
+
+.stage {
+  position: relative;
+}
+
+.diamonds {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 58%;
+}
+
+.diamonds img {
+  animation: pulse 4s ease-in-out infinite alternate;
+}
+
+.photo {
+  position: relative;
+  width: 86%;
+  height: auto;
+  margin-left: auto;
+  transform: scaleX(-1);
+}
+
+.mesh {
+  position: absolute;
+  right: 0;
+  bottom: -4%;
+  width: 26%;
+}
+
+.mesh img {
+  animation: spin 24s linear infinite;
+}
+
+.caption {
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--accent);
+  font-size: 0.875rem;
+}
+
+@keyframes pulse {
+  from {
+    transform: scale(0.96);
+  }
+  to {
+    transform: scale(1.08);
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 800px) {
+  .portrait {
+    max-width: 340px;
+  }
+}

@@ -1,0 +1,83 @@
+.terminal {
+  border: 1px solid var(--line);
+  font-size: 0.875rem;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+  padding-left: 1rem;
+  background-color: var(--accent);
+  color: var(--bg);
+  font-weight: 500;
+}
+
+.bar button {
+  align-self: stretch;
+  padding-inline: 1rem;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.bar button:disabled {
+  opacity: 0;
+}
+
+.bar button:focus-visible {
+  outline-color: var(--bg);
+  outline-offset: -6px;
+}
+
+.screen {
+  padding: 1rem;
+}
+
+.screen ul {
+  margin-top: 0.75rem;
+}
+
+.screen li {
+  display: flex;
+  gap: 0.75rem;
+  padding-block: 0.15rem;
+  transition: color 0.3s ease;
+}
+
+.waiting {
+  color: rgba(171, 178, 191, 0.55);
+}
+
+.running {
+  color: var(--accent);
+}
+
+.running .mark {
+  animation: blink 0.4s ease-in-out infinite alternate;
+}
+
+.passed .mark {
+  color: var(--success);
+  font-weight: 700;
+}
+
+.caption {
+  padding: 0.75rem 1rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+}
+
+.caption a {
+  color: var(--accent);
+}
+
+@keyframes blink {
+  from {
+    opacity: 0.2;
+  }
+}

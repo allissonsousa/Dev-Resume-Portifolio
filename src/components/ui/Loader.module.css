@@ -1,0 +1,40 @@
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  background-color: var(--bg);
+  border-bottom: 2px solid var(--accent);
+}
+
+.spinner {
+  width: clamp(80px, 20vw, 120px);
+  animation: spin 1.6s steps(16, end) infinite;
+}
+
+/* 32 caracteres: a largura em "ch" acompanha a fonte monoespaçada */
+.phrase {
+  width: 32ch;
+  overflow: hidden;
+  white-space: nowrap;
+  font-size: clamp(0.85rem, 3.6vw, 1.25rem);
+  font-weight: 600;
+  border-right: 0.2em solid var(--accent);
+  animation: type 1.3s steps(32, end);
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes type {
+  from {
+    width: 0;
+  }
+}
