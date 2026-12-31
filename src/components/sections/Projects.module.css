@@ -10,6 +10,11 @@
   min-width: min(300px, 100%);
 }
 
+.more {
+  margin-top: 2.5rem;
+  text-align: center;
+}
+
 @media (max-width: 680px) {
   .list > li {
     flex-basis: 100%;

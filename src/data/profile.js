@@ -5,8 +5,15 @@ import mail from '../assets/icons/mail.webp'
 
 export const EMAIL = 'allissonsousa7@outlook.com'
 
-export const REPOSITORY_URL =
-  'https://github.com/allissonsousa/Dev-Resume-Portifolio'
+/**
+ * Chave do formulário de contato, gerada em https://web3forms.com.
+ * É pública por definição: só permite enviar mensagens para o e-mail cadastrado.
+ */
+export const WEB3FORMS_ACCESS_KEY = 'COLE_SUA_CHAVE_AQUI'
+
+export const GITHUB_URL = 'https://github.com/allissonsousa'
+
+export const REPOSITORY_URL = `${GITHUB_URL}/Dev-Resume-Portifolio`
 
 export const COMPANY_URL = 'https://www.instagram.com/aspixelweb'
 
@@ -25,7 +32,7 @@ export const SOCIAL_LINKS = [
     icon: linkedin,
     url: 'https://www.linkedin.com/in/alllisson-sousa-541b39296/',
   },
-  { name: 'GitHub', icon: github, url: 'https://github.com/allissonsousa' },
+  { name: 'GitHub', icon: github, url: GITHUB_URL },
   { name: 'E-mail', icon: mail, url: `mailto:${EMAIL}` },
   {
     name: 'Discord',

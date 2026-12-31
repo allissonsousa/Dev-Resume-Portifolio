@@ -1,6 +1,7 @@
 import { motion, useReducedMotion } from 'framer-motion'
 import { HERO_FOCUS } from '../../data/profile'
 import { useTypewriter } from '../../hooks/useTypewriter'
+import ButtonLink from '../ui/ButtonLink'
 import HeroPortrait from './HeroPortrait'
 import styles from './Hero.module.css'
 
@@ -39,12 +40,10 @@ export default function Hero({ ready }) {
           "Criatividade e inovação sempre andam de mãos dadas"
         </motion.p>
         <motion.div className={styles.actions} variants={itemVariants}>
-          <a className={styles.primary} href="#contato">
+          <ButtonLink href="#contato" variant="primary">
             Contate-me!!
-          </a>
-          <a className={styles.secondary} href="#trabalhos">
-            Ver trabalhos
-          </a>
+          </ButtonLink>
+          <ButtonLink href="#trabalhos">Ver trabalhos</ButtonLink>
         </motion.div>
       </motion.div>
 

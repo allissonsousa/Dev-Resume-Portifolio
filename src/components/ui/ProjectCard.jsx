@@ -38,12 +38,16 @@ export default function ProjectCard({ project }) {
       <div className={styles.body}>
         <h3>{name}</h3>
         <p>{description}</p>
-        <a className={styles.link} href={url} target="_blank" rel="noopener noreferrer">
-          Ver projeto<span className="sr-only"> {name}</span>
-          <span className={styles.arrows} aria-hidden="true">
-            {'>>>'}
-          </span>
-        </a>
+        {url ? (
+          <a className={styles.link} href={url} target="_blank" rel="noopener noreferrer">
+            Ver projeto<span className="sr-only"> {name}</span>
+            <span className={styles.arrows} aria-hidden="true">
+              {'>>>'}
+            </span>
+          </a>
+        ) : (
+          <span className={styles.private}>Código privado</span>
+        )}
       </div>
     </motion.li>
   )

@@ -37,7 +37,7 @@ export default function ContactForm() {
         <textarea name="message" rows={5} required />
       </label>
       {/* Campo-armadilha: invisível para pessoas, preenchido por robôs */}
-      <input className={styles.trap} type="text" name="_honey" tabIndex={-1} autoComplete="off" aria-hidden="true" />
+      <input className={styles.trap} type="checkbox" name="botcheck" tabIndex={-1} aria-hidden="true" />
 
       <motion.button type="submit" disabled={isSending} whileTap={{ scale: 0.96 }}>
         {isSending ? 'Enviando...' : 'Enviar mensagem'}

@@ -83,6 +83,13 @@
   text-decoration: none;
 }
 
+.private {
+  margin-top: auto;
+  padding: 0.5rem 0.9rem;
+  border: 1px dashed var(--muted);
+  color: var(--muted);
+}
+
 /* A área clicável cobre o card inteiro */
 .link::before {
   content: '';

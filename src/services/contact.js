@@ -1,6 +1,6 @@
-import { EMAIL } from '../data/profile'
+import { WEB3FORMS_ACCESS_KEY } from '../data/profile'
 
-const ENDPOINT = `https://formsubmit.co/ajax/${EMAIL}`
+const ENDPOINT = 'https://api.web3forms.com/submit'
 
 export async function sendContactMessage(fields) {
   const response = await fetch(ENDPOINT, {
@@ -8,14 +8,14 @@ export async function sendContactMessage(fields) {
     headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
     body: JSON.stringify({
       ...fields,
-      _subject: 'Novo contato pelo portfólio!',
-      _captcha: 'false',
+      access_key: WEB3FORMS_ACCESS_KEY,
+      subject: 'Novo contato pelo portfólio!',
+      from_name: 'Portfólio',
     }),
   })
   const result = await response.json()
 
-  // O FormSubmit pode responder 200 e ainda assim recusar o envio
-  if (!response.ok || String(result.success) !== 'true') {
+  if (!response.ok || !result.success) {
     throw new Error(result.message ?? 'Falha ao enviar a mensagem')
   }
 }

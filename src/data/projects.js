@@ -1,12 +1,11 @@
 import bwCestaBasica from '../assets/projects/bw-cesta-basica.webp'
 import capricho from '../assets/projects/capricho.webp'
-import financeBase from '../assets/projects/finance-base.webp'
-import healthData from '../assets/projects/health-data.webp'
 import lavanderia from '../assets/projects/lavanderia-5-estrelas.webp'
-import pythonStudies from '../assets/projects/python-studies.webp'
+import qaStudies from '../assets/projects/qa-studies.webp'
 import speedCube from '../assets/projects/speed-cube.webp'
 import studioVieira from '../assets/projects/studio-vieira.webp'
 
+/** Projeto sem `url` aparece com o aviso "Código privado" no lugar do link. */
 export const PROJECTS = [
   {
     id: 'capricho',
@@ -25,7 +24,6 @@ export const PROJECTS = [
     image: bwCestaBasica,
     imagePosition: 'left top',
     tags: ['TypeScript', 'React', 'Node.js', 'PostgreSQL'],
-    url: 'https://github.com/allissonsousa/bw-staple-foods',
   },
   {
     id: 'studio-vieira',
@@ -41,42 +39,28 @@ export const PROJECTS = [
     id: 'lavanderia-5-estrelas',
     name: 'Lavanderia 5 Estrelas',
     description:
-      'Site de uma lavanderia de Areado/MG, com serviços, planos e cálculo de preço.',
+      'Site de uma lavanderia de Areado/MG, com preços, planos e montagem de pedido.',
     image: lavanderia,
     imagePosition: 'left top',
     tags: ['Next.js', 'React', 'TypeScript'],
     url: 'https://lavanderia-5-estrelas.vercel.app/',
   },
   {
-    id: 'health-data',
-    name: 'Saúde Quest',
-    description: 'Análise de dados públicos de saúde com Python.',
-    image: healthData,
-    tags: ['Python', 'API', 'AI', 'SQL', 'Excel'],
-    url: 'https://github.com/allissonsousa/Health-Data-Py',
-  },
-  {
-    id: 'finance-base',
-    name: 'Finance View',
-    description: 'Acompanhamento de valores da bolsa, com CRUD em Java.',
-    image: financeBase,
-    tags: ['Java', 'Spring', 'SQL', 'Docker'],
-    url: 'https://github.com/allissonsousa/Finance-Base-Java',
+    id: 'qa-studies',
+    name: 'QA Studies',
+    description:
+      'Automação de testes e2e e de API com Cypress, Page Objects e execução no GitHub Actions.',
+    image: qaStudies,
+    imagePosition: 'left top',
+    tags: ['Cypress', 'JavaScript', 'API', 'CI'],
+    url: 'https://github.com/allissonsousa/QA-studies',
   },
   {
     id: 'speed-cube',
-    name: 'Speed Timer',
+    name: 'SpeedCubee',
     description: 'Cronômetro para cubo mágico com métricas.',
     image: speedCube,
     tags: ['HTML', 'CSS', 'JavaScript'],
     url: 'https://allissonsousa.github.io/SpeedCubee-Timer/pages/home.html',
-  },
-  {
-    id: 'python-study',
-    name: 'Python Study',
-    description: 'Estudos e testes realizados com Python.',
-    image: pythonStudies,
-    tags: ['Python', 'Excel', 'SQL', 'Pandas'],
-    url: 'https://github.com/allissonsousa/Python-Study',
   },
 ]
